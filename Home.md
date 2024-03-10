@@ -1,7 +1,7 @@
 Welcome to the Memo wiki!
 
-[Git](gdb)
+[Git](git)
 
-Gdb
+[Gdb](gdb)
 
-Valgrind
+[Valgrind](valgrind)
