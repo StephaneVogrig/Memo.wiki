@@ -1,6 +1,6 @@
 Welcome to the Memo wiki!
 
-Git
+[Git](gdb)
 
 Gdb
 
